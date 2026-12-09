@@ -75,7 +75,7 @@
 		"eslint-config-prettier": "10.1.9",
 		"eslint-plugin-prettier": "5.5.7",
 		"husky": "9.1.7",
-		"lint-staged": "17.6.3",
+		"lint-staged": "17.7.0",
 		"prettier": "3.10.2",
 		"reflect-metadata": "0.2.2",
 		"release-it": "21.1.3",
