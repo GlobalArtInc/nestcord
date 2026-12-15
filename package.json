@@ -71,7 +71,7 @@
 		"@typescript-eslint/parser": "8.75.0",
 		"discord-api-types": "0.38.63",
 		"discord.js": "14.28.1",
-		"eslint": "10.16.0",
+		"eslint": "10.17.0",
 		"eslint-config-prettier": "10.2.0",
 		"eslint-plugin-prettier": "5.5.7",
 		"husky": "9.1.7",
