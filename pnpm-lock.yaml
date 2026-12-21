@@ -21,8 +21,8 @@ importers:
         specifier: ^1.9.0
         version: 1.22.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       cron:
-        specifier: 4.4.2
-        version: 4.4.2
+        specifier: 5.0.0
+        version: 5.0.0
       deepmerge:
         specifier: ^4.3.1
         version: 4.3.1
@@ -3720,6 +3720,9 @@ packages:
   '@types/luxon@3.7.1':
     resolution: {integrity: sha512-H3iskjFIAn5SlJU7OuxUmTEpebK6TKB8rxZShDslBMZJ5u9S//KM1sbdAisiSrqwLQncVjnpi2OK2J51h+4lsg==}
 
+  '@types/luxon@3.7.6':
+    resolution: {integrity: sha512-6KSjliQAXK8ZLgFQO4B7iE4Rpf/B3rItzCFuXezBY/XIAGxOdLd7vRNK9/StRPwiS/yJsVbB7HKpW46B8tcEuQ==}
+
   '@types/mdast@4.0.4':
     resolution: {integrity: sha512-kGaNbPh1k7AFzgpud/gMdvIm5xuECykRR+JnWKQno9TAXVa6WIVCGTPvYGekIDL4uwCZQSYbUxNBSb1aUo79oA==}
 
@@ -4646,8 +4649,8 @@ packages:
     resolution: {integrity: sha512-fkdfq+b+AHI4cKdhZlppHveI/mgz2qpiYxcm+t5E5TsxX7QrLS1VE0+7GENEk9z0EeGPcpSciGv6ez24duWhwQ==}
     engines: {node: '>=18.x'}
 
-  cron@4.4.2:
-    resolution: {integrity: sha512-sXlg/D5CdX7M4q3isDCbBD3XCHXExr3yBFwfZ1xaSe/IUVd3DmsnVzeSRjLlJeohbK+j4UtdKmY9k735RMl5XQ==}
+  cron@5.0.0:
+    resolution: {integrity: sha512-Jpg6T2kOff2VbEWuK23gqYT443RSVJobWyk8yWyR4eVQqiYHA8X8EZjQWLqrM0qXFzs+Na2bgqdJmKlM3fnjAA==}
     engines: {node: '>=18.x'}
 
   cross-spawn@7.0.6:
@@ -13163,6 +13166,8 @@ snapshots:
 
   '@types/luxon@3.7.1': {}
 
+  '@types/luxon@3.7.6': {}
+
   '@types/mdast@4.0.4':
     dependencies:
       '@types/unist': 3.0.3
@@ -14202,9 +14207,9 @@ snapshots:
       '@types/luxon': 3.7.1
       luxon: 3.7.2
 
-  cron@4.4.2:
+  cron@5.0.0:
     dependencies:
-      '@types/luxon': 3.7.1
+      '@types/luxon': 3.7.6
       luxon: 3.7.2
 
   cross-spawn@7.0.6:
